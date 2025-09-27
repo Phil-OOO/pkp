@@ -1,0 +1,143 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    *{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header{
+
+    width: 100%;
+    height: 80px;
+    background-color:  greenyellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*.logo{
+    width: 70px; 
+    height: 70px;
+}
+*/
+.logo a img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    height: 80px;
+}
+
+.menu a{
+  color: black;
+  text-decoration: none;  
+  font-size: 24px;
+}
+
+.menu{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+    height: 80px;
+}
+
+main{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    height:calc(100vh - 80px) ;
+}
+
+.Myimage{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height:calc(100vh - 80px) ;
+}
+
+
+.Myimage img{
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 40%;
+    border: 2px solid greenyellow;
+}
+
+
+.Mytext{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height:calc(100vh - 80px) ;
+    flex-direction: column;
+
+}
+
+.Mytext h1{
+    font-size: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: greenyellow;
+}
+
+   </style>
+</head>
+<body>
+    <!--header start here-->
+    <header>
+        <nav>
+
+
+        <div class="logo">
+      <a href=""> <img src="images/567892.jpg" alt=""></a>
+
+        </div>
+
+        <div class="menu">
+            <a href="">Home</a>
+            
+            <a href="">Profile</a>
+            <a href="">About Us</a>
+            <a href="">Contact Us</a>
+        </div>
+
+        </nav>
+
+    </header>
+    <!--hearder ends here-->
+    <main>
+        <div class="Myimage">
+        <img src="images/tech2.jpg" alt="profile picture">
+        </div>
+
+        <div class="Mytext">
+        <h1>My name is Phil , I am a web designer</h1>
+        <p>I’m a web designer who lives and breathes coding. 
+            I love creating beautiful, functional websites that not only look amazing but also deliver seamless user experiences.
+             Whether it’s  solving complex problems, or designing nice layouts I’m all about making the web a more engaging and inspiring place.
+               
+        </p>
+        </div>
+    </main>
+</body>
+</html>
